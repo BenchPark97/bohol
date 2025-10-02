@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>보홀 4박5일 — 일정 플래너</title>
+  <meta name="description" content="보홀 4박5일(2025-11-26 ~ 11-30) 여행 일정. 바로 배포 가능한 정적 사이트.">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="app-header">
+  <div class="brand">
+    <img src="assets/island.svg" alt="island" class="logo">
+    <div>
+      <h1>보홀 일정 플래너</h1>
+      <p class="sub">2025-11-26 ➜ 2025-11-30 · 4박5일</p>
+    </div>
+  </div>
+  <nav class="actions">
+    <button id="btnShare" class="btn">공유</button>
+    <button id="btnICS" class="btn">캘린더(.ics)</button>
+    <button id="btnPrint" class="btn outline">프린트</button>
+    <button id="btnDownload" class="btn outline">JSON 저장</button>
+  </nav>
+</header>
+
+<main class="container" id="app">
+  <section class="card hero">
+    <h2>개요</h2>
+    <ul class="trip-meta" id="tripMeta"></ul>
+    <p class="muted">일정은 자유롭게 수정하고 저장할 수 있어요. 지도 아이콘을 누르면 Google 지도 링크가 열립니다.</p>
+  </section>
+
+  <section id="days"></section>
+
+  <section class="card">
+    <h2>빠른 메모</h2>
+    <textarea id="quickNotes" placeholder="투어 바우처, 픽업시간, 환전 등 메모"></textarea>
+  </section>
+
+  <footer class="footer">
+    <span>만든이: ChatGPT · 배포: 정적 호스팅(예: Vercel/Netlify/GitHub Pages)</span>
+  </footer>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

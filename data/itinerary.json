@@ -1,0 +1,165 @@
+{
+  "trip": {
+    "title": "보홀 4박5일 여행",
+    "dates": {
+      "start": "2025-11-26",
+      "end": "2025-11-30"
+    },
+    "timezone": "Asia/Seoul",
+    "destination": "Bohol, Philippines",
+    "notes": "당진시청 @dangjindb3 전용 — 바로 배포 가능한 정적 사이트"
+  },
+  "days": [
+    {
+      "date": "2025-11-26",
+      "title": "DAY 1 — 인천 ✈︎ 보홀(팡라오) · 체크인 · 해변 산책",
+      "items": [
+        {
+          "time": "06:30",
+          "what": "이동 준비 · 공항 도착",
+          "detail": "여권/환전/유심·eSIM 확인"
+        },
+        {
+          "time": "10:00",
+          "what": "인천 ✈︎ 보홀(팡라오) 이동",
+          "detail": "항공편 기준에 맞춰 조정"
+        },
+        {
+          "time": "15:00",
+          "what": "호텔 체크인",
+          "detail": "팡라오 섬 근처 숙소"
+        },
+        {
+          "time": "17:00",
+          "what": "알로나 비치 산책 & 노을 감상",
+          "detail": "저녁 식사: 해산물 추천",
+          "map": "https://maps.google.com/?q=Alona+Beach"
+        },
+        {
+          "time": "20:30",
+          "what": "휴식",
+          "detail": "내일 투어 대비 일찍 취침"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-27",
+      "title": "DAY 2 — 초콜릿 힐·타르시어·로복강 크루즈 (보홀 컨트리사이드)",
+      "items": [
+        {
+          "time": "08:00",
+          "what": "호텔 조식",
+          "detail": ""
+        },
+        {
+          "time": "09:00",
+          "what": "타르시어 보호구역",
+          "detail": "플래시 금지·조용히 관람",
+          "map": "https://maps.google.com/?q=Tarsier+Conservation+Area"
+        },
+        {
+          "time": "11:00",
+          "what": "초콜릿 힐 전망대",
+          "detail": "전망 포인트 사진",
+          "map": "https://maps.google.com/?q=Chocolate+Hills+Complex"
+        },
+        {
+          "time": "12:30",
+          "what": "로복강 크루즈(선상 뷔페)",
+          "detail": "현지 음악·공연",
+          "map": "https://maps.google.com/?q=Loboc+River+Cruise"
+        },
+        {
+          "time": "15:30",
+          "what": "바클라욘 교회/혈맹 기념상 (옵션)",
+          "detail": "시간 여유에 따라"
+        },
+        {
+          "time": "18:00",
+          "what": "팡라오 복귀 · 저녁",
+          "detail": "마사지/스파 옵션"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-28",
+      "title": "DAY 3 — 발리카삭 스노클링(거북이) · 버지니아 섬/버지니아 군도",
+      "items": [
+        {
+          "time": "06:00",
+          "what": "조식 · 선착장 이동",
+          "detail": ""
+        },
+        {
+          "time": "07:00",
+          "what": "발리카삭 아일랜드 트립",
+          "detail": "거북이 포인트 스노클링",
+          "map": "https://maps.google.com/?q=Balicasag+Island"
+        },
+        {
+          "time": "11:30",
+          "what": "버지니아 섬(혹은 버지니아 군도) 모래톱",
+          "detail": "사진 · 휴식 (조수 간만에 따라 접근 변동)"
+        },
+        {
+          "time": "14:00",
+          "what": "팡라오 복귀 · 점심",
+          "detail": "휴식"
+        },
+        {
+          "time": "18:30",
+          "what": "디너 · 바/카페",
+          "detail": "자유 일정"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-29",
+      "title": "DAY 4 — 힌아그다난 동굴 · 자유일정 (카페·스파·쇼핑)",
+      "items": [
+        {
+          "time": "09:00",
+          "what": "힌아그다난 동굴",
+          "detail": "지하 석회동굴 수심 주의",
+          "map": "https://maps.google.com/?q=Hinagdanan+Cave"
+        },
+        {
+          "time": "12:00",
+          "what": "점심 · 기념품 숍",
+          "detail": "칼라마시, 말룽가이 제품 등"
+        },
+        {
+          "time": "15:00",
+          "what": "리조트 수영/스파",
+          "detail": "휴식"
+        },
+        {
+          "time": "18:30",
+          "what": "선셋 스폿 재방문(알로나/둘호jo)",
+          "detail": "자유"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-30",
+      "title": "DAY 5 — 체크아웃 · 보홀(팡라오) ✈︎ 인천",
+      "items": [
+        {
+          "time": "08:00",
+          "what": "조식 · 체크아웃",
+          "detail": ""
+        },
+        {
+          "time": "11:00",
+          "what": "공항 이동",
+          "detail": "항공편 시간에 맞춰 조정"
+        },
+        {
+          "time": "14:00",
+          "what": "보홀 ✈︎ 인천",
+          "detail": ""
+        }
+      ]
+    }
+  ]
+}
